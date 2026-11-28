@@ -18,7 +18,7 @@ from calculations import calculate_reactor_results
 # ------------------------------------------------------------
 st.set_page_config(
     page_title="FTS Packed Bed Sim Lab",
-    page_icon="assets/fts_reactor.png",
+    page_icon="fts_reactor.png",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -385,14 +385,14 @@ with st.sidebar:
     )
 
     st.divider()
-    reactor_image = Path(__file__).parent / "assets" / "fts_reactor.png"
+    reactor_image = Path(__file__).parent /"fts_reactor.png"
     if reactor_image.exists():
         st.image(
             str(reactor_image),
             use_container_width=True
         )
     else:
-        st.info("Add the reactor photograph to assets/fts_reactor.png.")
+        st.info("Add the reactor photograph to fts_reactor.png.")
 
 
 
